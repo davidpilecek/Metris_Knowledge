@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "platform": "Metris",
+  "applications": [
+    {
+      "id": "display-studio",
+      "name": "Display Studio",
+      "coverage_status": "seeded_mixed_evidence",
+      "primary_document": "docs/applications/display-studio/knowledge.md",
+      "overview_document": "docs/applications/display-studio/README.md",
+      "observed_versions": [
+        {
+          "component": "Opp.UI.Components.DisplayStudio",
+          "version": "2026.1.1.2",
+          "basis": "assembly-qualified name in retained reference material"
+        },
+        {
+          "component": "Telerik.Windows.Controls.Diagrams",
+          "version": "2024.4.1111.462",
+          "basis": "assembly-qualified name in retained XML skeleton"
+        }
+      ],
+      "source_ids": [
+        "display-studio-reference-export",
+        "display-studio-calibration-v1",
+        "display-studio-historical-conversation-recovery"
+      ],
+      "known_artifact_types": [
+        "RadDiagram clipboard XML",
+        "gzipped JSON .disp"
+      ],
+      "last_reviewed": "2026-11-26"
+    }
+  ]
+}

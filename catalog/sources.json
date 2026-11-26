@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "display-studio-reference-export",
+      "application_id": "display-studio",
+      "kind": "exported_artifact",
+      "title": "DisplayStudioClaudeTest.txt / Overview.disp reference export",
+      "availability": "described_in_seed_document_not_committed",
+      "evidence_status": "confirmed_export",
+      "notes": "Source for the retained XML skeleton, object fields, dimensions and assembly-qualified versions."
+    },
+    {
+      "id": "display-studio-calibration-v1",
+      "application_id": "display-studio",
+      "kind": "calibration",
+      "title": "Display Studio calibration screen v1",
+      "availability": "results_recorded_raw_artifact_not_committed",
+      "evidence_status": "confirmed_calibration",
+      "notes": "Source for recorded rendering behavior of text, shapes, images, lines and dynamic objects."
+    },
+    {
+      "id": "display-studio-historical-conversation-recovery",
+      "application_id": "display-studio",
+      "kind": "historical_notes",
+      "title": "Recovered prior discussion of direct OPC bindings and runtime context",
+      "availability": "summary_recovered_original_sample_unavailable",
+      "evidence_status": "historical_unverified",
+      "notes": "Source for ProcessData/OpcPath observations, BoolObjectScada counts, MCMS address examples and the PERMISSION_LEVEL placeholder."
+    }
+  ]
+}
